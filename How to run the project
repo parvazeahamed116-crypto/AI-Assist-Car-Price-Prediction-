@@ -1,0 +1,96 @@
+How to Run the Project
+
+Prerequisites
+
+- Python 3.11 or later
+- Git
+- Streamlit
+- Internet connection (for installing dependencies)
+
+Step 1: Clone the Repository
+
+```bash
+git clone https://github.com/parvazeahamed116-crypto/ai-assist-car-price-prediction.git
+```
+
+Step 2: Navigate to the Project Directory
+
+```bash
+cd ai-assist-car-price-prediction
+```
+
+Step 3: Create a Virtual Environment
+
+Windows
+
+```bash
+python -m venv venv
+```
+
+Linux/macOS
+
+```bash
+python3 -m venv venv
+```
+
+Step 4: Activate the Virtual Environment
+
+Windows
+
+```bash
+venv\Scripts\activate
+```
+
+Linux/macOS
+
+```bash
+source venv/bin/activate
+```
+
+Step 5: Install the Required Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+Step 6: Run the Machine Learning Pipeline
+
+Train the machine learning models and generate the required files before launching the application.
+
+```bash
+python run_full_pipeline.py
+```
+
+Step 7: Launch the Streamlit Application
+
+```bash
+streamlit run streamlit_app.py
+```
+
+If the `streamlit` command is not recognized, run:
+
+```bash
+python -m streamlit run streamlit_app.py
+```
+
+Step 8: Open the Application
+
+After the application starts, open your web browser and visit:
+
+```
+http://localhost:8501
+```
+
+The application is now ready to use.
+
+Using Claude Code (Optional)
+
+If you want to continue developing or modifying this project using Claude Code:
+
+1. Open Claude Code or Claude Desktop.
+2. Open the project folder.
+3. Allow Claude to analyze the codebase.
+4. Describe the feature, enhancement, or bug fix you want.
+5. Review the generated changes.
+6. Test the application locally.
+7. Commit and push the updated code to GitHub.
